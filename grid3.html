@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .grid{
+            height: 100vh;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(4,1fr);
+            gap: 10px;
+            justify-items: start;
+            grid-template-areas: 
+            'a b c d'
+            'a f f d'
+            'e f f i'
+            'e g h h';
+        }
+        .box{
+            height: 100%;
+            width: 100%;
+        }
+        .box img{
+            height: 100%;
+            width: 100%;
+        }
+        .a1{
+            grid-area: a;
+            background: url();
+        }
+        .a2{
+            grid-area: b;
+        }
+        .a3{
+           grid-area: c;
+        }
+        .a4{
+            grid-area: d;
+        }
+        .a5{
+             grid-area: e;
+        }
+        .a6{
+            grid-area: f;
+        }
+        .a7{
+            grid-area: g;
+        }
+        .a8{
+           grid-area: h;
+        }
+        .a9{
+           grid-area: i;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <section class="grid">
+     <div class="box a1">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a2">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a3">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a4">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a5">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a6">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a7">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a8">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     <div class="box a9">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+
+     </section>
+            
+</body>
+</html>

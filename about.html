@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            height: 100vh;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(4,1fr);
+            gap: 10px;
+            justify-items: start;
+            justify-content: center;
+        }
+        .box{
+            height: 100%;
+            width: 100%;
+        }
+        .box img{
+            height: 100%;
+            width: 100%;
+        }
+        .a1{
+            grid-row-start: 1;
+            grid-row-end: 3;
+            grid-column-start: 1;
+            grid-column-end:2 ;
+        }
+        .a2{
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 2;
+            grid-column-end: 3;
+        }
+        .a3{
+            grid-row-start: 1;
+             grid-row-end: 2;
+            grid-column-start:3 ;
+            grid-column-end:4 ;
+
+        }
+        .a4{
+            grid-row-start:  1;
+            grid-row-end: 3;
+            grid-column-start: 4;
+            grid-column-end: 5;
+        }
+        .a5{
+             grid-row-start:  3;
+            grid-row-end: 5;
+            grid-column-start: 1;
+            grid-column-end: 2;
+        }
+        .a6{
+            grid-row-start: 2 ;
+            grid-row-end: 4;
+            grid-column-start: 2;
+            grid-column-end: 4;
+        }
+        .a7{
+            grid-row-start: 4;
+            grid-row-end: 5;
+            grid-column-start: 2;
+            grid-column-end: 3;
+        }
+        .a8{
+            grid-row-start: 4;
+            grid-row-end: 5;
+            grid-column-start: 3;
+            grid-column-end:4;
+        }
+        .a9{
+            grid-row-start: 3 ;
+            grid-row-end: 5;
+            grid-column-start: 4;
+            grid-column-end:5;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <section class="grid">
+     <div class="box a1">
+
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a2">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a3">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a4">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a5">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a6">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a7">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a8">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     <div class="box a9">
+        <img src="img\shanghai-1.jpg" alt="">
+     </div>
+     </section>
+            
+</body>
+</html>

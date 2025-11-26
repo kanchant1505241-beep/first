@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(122, 197, 220);
+        justify-content: center;
+        align-items: center;
+
+    }
+    .first{
+        background: white;
+        border-radius: 10px ;
+        box-shadow: 0 0 5px #f28b8b;;
+        margin: 200px;
+        height: 600px;
+        width: 700px;
+        text-align: center;
+        margin-top: 50px;
+    
+    }
+    .top{
+        margin: 50px;
+        padding: 20px;
+    }
+    h2{
+        text-align: center;
+        color: blue;
+    }
+    .one{
+        display: flex;
+        justify-content: space-evenly
+        
+    }
+
+    .two{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        grid-template-rows: 1fr 1fr 1fr;
+        justify-content: center;
+        justify-content: space-evenly;
+
+    }
+    button{
+        background: blue;
+        border-radius: 10px;
+    }
+    i{
+        border: black;
+    }
+    .search{
+        display: flex;
+        gap: 220px;
+       
+    }
+    .search button{
+        text-align: center;
+        padding: 5px 60px;
+    }
+    .search input{
+       
+        outline-color: rgb(94, 59, 59);
+    }
+
+
+</style>
+<body>
+    <section class="first">
+        <div class="top">
+            
+        <h2>Task Manager</h2>
+        
+        <div class="two">
+            <div class="search">
+        <input type="text" placeholder="What needs to be done?">
+        <button onclick="alert('Task has been added')">Add Task</button>
+        </div>
+        </div>
+        <div class="two">
+        <i class="fa-solid fa-square-check"></i>
+        <p>Task A</p>
+        <button onclick="alert('Task has been removed')">Removed</button>
+        </div>
+
+        <div class="two">
+        <i class="fa-solid fa-square-check"></i>
+        <p>Task A</p>
+        <button onclick="alert('Task has been removed')">Removed</button>
+        </div>
+
+        <div class="two">
+        <i class="fa-solid fa-square-check"></i>
+        <p>Task A</p>
+        <button onclick="alert('Task has been removed')">Removed</button>
+        </div>
+        </div>
+
+
+
+    </section>
+</body>
+</html>

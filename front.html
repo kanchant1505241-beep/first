@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        
+        
+        body{
+            height: 500vh;
+          
+         
+        }
+
+
+
+
+        .first{
+            background-color: rgb(187, 179, 179);
+            height: 50px;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+            display:flex;
+            position: sticky;
+            top: 0;
+            bottom: 0;
+
+
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            font-size: 35px;
+            font-weight: bold;
+            color: rgb(125, 40, 40);
+            position: absolute;
+            left: 20px;
+        }
+      
+       .links{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        position: absolute;
+        right: 20px;
+        font-size: 20px;
+        font-weight: bolder;
+       }
+       
+       .links input{
+        padding: 6px 40px;
+        border-radius: 200px;
+        outline-color: rgb(94, 59, 59);
+        
+        
+       }
+        a{
+            text-decoration: none;
+            color: rgb(125, 40, 40);
+        }
+
+        a:hover{
+        color: black;
+
+       }
+
+
+       .second{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+       }
+
+       .whyus{
+        
+        background: #cdb8b8;
+        height: 300px;
+        width: 800px;
+        text-align: center;
+        color: rgb(94, 59, 59);
+        font-style: oblique;
+        font-size: larger;
+        justify-content: space-evenly;
+    
+       }
+       .why{
+        padding-top: 40px;
+       opacity: 0;
+         transform: translateY(30px); 
+        animation: slideUp 2.5s ease-out forwards;
+       }
+       @keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+    
+       .image img{
+        padding-top: 4px;
+        height: 300px;
+        width: 300px;
+        box-shadow: 0 0 5px #f28b8b;
+       }
+       
+
+       .third{
+        margin: 0px;
+        padding: 0px;
+        height: 600px;
+        
+       }
+
+       .c{
+        height: 50px;
+        border: 3px solid rgb(94, 59, 59);
+        padding: 50px;
+        background:#cdb8b8 ;
+        font-size: xx-large;
+        font-style: oblique;
+        text-align: center;
+        color: rgb(94, 59, 59);
+       }
+
+       
+       .three{
+        height: 500px;
+        margin-top: 20px;
+        background: #cdb8b8;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 40px;
+        /* display: grid;
+        grid-template-columns: repeat(3, 1fr); */
+
+       }
+       .three img{
+        height: 400px;
+        width: 350px;
+       
+       }
+
+      .fourth{
+        margin-top: 90px;
+        height: 100px;
+        background: #cdb8b8;
+        /* padding: 6px 40px;
+        border-radius: 200px;
+        outline-color: rgb(94, 59, 59); */
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+      }
+      .icon{
+        display: flex;
+        justify-content: space-evenly;
+        gap: 40px;
+      }
+      .svg1 {
+         height: 30px;
+         width: 200px;
+        border: 3px solid rgb(94, 59, 59); 
+      
+      }
+      .footer{
+         margin-top: 20px;
+        background: #cdb8b8;
+        text-align: center;
+      }
+      .about{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        justify-content: center;
+      
+      
+    }
+    .copyright{
+      text-align: center;
+      border-top: 1px solid black;
+      border-bottom: 1px solid black;
+    }
+    .footer-section{
+      align-items: center;
+    }
+    
+    
+      
+      
+      
+    </style>
+</head>
+<body>
+    <section class="first">
+            <div class="logo">
+                <i class="fa-solid fa-user-graduate" ></i>
+            </div>
+           
+            <div class="links">
+                <!-- <label for="search">Search:</label> -->
+                <input type="text" placeholder="search here..." >
+            
+                <a href="index.html">Home</a>
+                <a href="grid.html">About</a>
+                <a href="gridpic.html">Courses</a>
+                <a href="grid1.html">Blog</a>
+                <a href="about.html">Contact</a>
+            </div>
+    </section>
+    
+
+
+    <section class="second">
+        <div class="whyus">
+            <div class="why">
+                <h1>Why us?</h1>
+                <p>At E-shiksha, we believe education should be accessible, engaging, and empowering for every learner. Our platform is designed to provide high-quality learning resources, expert guidance, and interactive tools that make studying easier and more effective.</p>
+            </div>
+        </div>
+
+        <div class="image">
+            <img src="img\download.jfif" alt="">
+        </div>
+     </section>
+
+
+    <section class="third">
+            <div class="c">
+                Education is the most powerful weapon which you can use to change the world
+            </div>
+            <div class="three">
+                 <div class="img1">
+                 <img src="img\shanghai-1.jpg" alt="">
+                 </div>
+
+                 <div class="img1">
+                 <img src="img\shanghai-1.jpg" alt="">
+                 </div>
+
+                 <div class="img1">
+                 <img src="img\shanghai-1.jpg" alt="">
+                 </div>
+            </div>
+         
+    </section>
+
+    <section class="fourth">
+        <div class="icon">
+            <div class="svg1">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Graduation</span>
+            </div>
+            <div class="svg1">
+                <i class="fa-solid fa-landmark"></i>
+                <span>Onlineclass</span>
+            </div>
+            <div class="svg1">
+                <i class="fa-solid fa-book"></i>
+                <span>library</span>
+            </div>
+        </div>
+          
+    </section>
+
+      <footer class="footer">
+        <div class="about">
+            <div class="footer-section">
+                <h3>E-shiksha</h3>
+                <p>An education website offers courses and resources for learners and educators. It makes learning accessible anytime, anywhere. These platforms foster interaction between students and instructors for a dynamic experience.</p>
+            </div>
+            <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ol>
+            <ul><a href="#">Home</a></ul>
+            <ul><a href="#">Courses</a></ul>
+            <ul><a href="#">About</a></ul>
+            <ul><a href="#">Contact</a></ul>
+            </ol>
+            </div>
+            <div class="footer-section">
+            <h3>Contact</h3>
+            <p><i class="fa-solid fa-envelope"></i> info@eshiksha.com</p>
+            <p><i class="fa-solid fa-phone"></i> +977-9800000000</p>
+            </div>
+          </div>
+             <div class="copyright">
+              <p>© 2025 E-shiksha. All rights reserved.</p>
+             </div>
+           </footer>
+     
+</body>
+</html>
